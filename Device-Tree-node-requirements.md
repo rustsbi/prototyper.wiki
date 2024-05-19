@@ -6,8 +6,9 @@ This path must contain the path and settings of standard output device within th
 
 Example values:
 
-- `serial0:115200n8`
-- `/soc/uart@10000000`
-- `serial0`
+- `"serial0:115200n8"`
+- `"/soc/uart@10000000"`
+- `"serial0"`
+- `&uart0`
 
 Link: [linux drivers/of/fdt.c](https://github.com/torvalds/linux/blob/0450d2083be6bdcd18c9535ac50c55266499b2df/drivers/of/fdt.c#L898)
